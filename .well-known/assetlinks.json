@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.fundifix.twa",
+      "sha256_cert_fingerprints": [
+        "F3:D2:BE:F3:5B:6D:FB:7F:82:66:05:02:64:1F:5A:72:78:32:D1:CD:73:F3:8E:40:B2:0F:94:52:E6:33:8B:BC"
+      ]
+    }
+  }
+]
